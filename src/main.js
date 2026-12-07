@@ -7,7 +7,7 @@ import { createRouter, createWebHistory } from "vue-router"
 import articles from './data/articles.js'
 
 const router = createRouter({
-    history: createWebHistory(),
+    history: createWebHistory(import.meta.env.BASE_URL),
     routes,
 })
 

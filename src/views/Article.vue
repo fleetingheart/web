@@ -31,7 +31,7 @@ const isError = ref(false);
 
 onMounted(async () => {
     try {
-        const response = await axios.get(`/articles_md/${file}`);
+        const response = await axios.get(`${import.meta.env.BASE_URL}articles_md/${file}`);
         const respStringIfMissing = "<title>Fleeting Heartbeat Studios</title>";
 
         // TODO: This is a hacky way to check if the article exists, but it works for now
