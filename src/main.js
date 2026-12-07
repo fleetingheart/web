@@ -27,9 +27,9 @@ const getArticleTitle = async (file) => {
 };
 
 router.beforeEach(async (to, from, next) => {
-    if (to.path.includes('/articles/')) {
+    const articleFile = to.params.file;
+    if (articleFile) {
         try {
-            const articleFile = to.params.file;
             const articleTitle = await getArticleTitle(articleFile); // Simulate API call
             document.title = `${articleTitle} | FHS`; // Set the document title
             next();

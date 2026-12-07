@@ -9,8 +9,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@vercel/analytics": "^1.4.1",
-    "@vercel/speed-insights": "^1.1.0",
     "autoprefixer": "^10.4.20",
     "axios": "^1.7.9",
     "marked": "^12.0.2",
