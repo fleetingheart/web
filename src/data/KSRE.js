@@ -28,6 +28,6 @@ export default {
         ios: `https://github.com/fleetingheart/ksre/releases/download/${KSRE_VERSION}/KSRE-ios.ipa`,
         fdroid: 'https://f-droid.org/en/packages/sh.fhs.ksre/',
         aur: 'https://aur.archlinux.org/packages/katawa-shoujo-reengineered-bin',
-        nix_os: 'https://search.nixos.org/packages?channel=24.11&from=0&size=50&sort=relevance&type=packages&query=katawa-shoujo-re-engineered'
+        nix_os: 'https://search.nixos.org/packages?type=packages&query=katawa-shoujo-re-engineered'
     }
 }
